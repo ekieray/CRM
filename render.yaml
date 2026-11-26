@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: wa-blaster
+    runtime: node
+    plan: free
+    buildCommand: echo "tidak ada build"
+    startCommand: node server.js
+    envVars:
+      - key: WA_TOKEN
+        sync: false
+      - key: WA_PHONE_ID
+        sync: false
+      - key: VERIFY_TOKEN
+        generateValue: true
+      - key: APP_PASSWORD
+        generateValue: true
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GOOGLE_PLACES_KEY
+        sync: false
